@@ -69,3 +69,20 @@ Node.js + Express
 Consultas SQL
    ↓
 PostgreSQL
+```
+
+## Componentes del proyecto
+
+El repositorio contiene dos aplicaciones principales:
+
+```text
+Grupo-2---Implementaci-n-de-un-software-web/
+│
+├── concurso-tarpuy-main/
+│   └── Sistema de Inscripciones
+│
+└── Resultados-ConcursoMat2026-main/
+    └── Sistema de Resultados
+```
+
+Ambos sistemas permiten cubrir el flujo completo del concurso, desde la inscripción hasta la publicación de resultados.
