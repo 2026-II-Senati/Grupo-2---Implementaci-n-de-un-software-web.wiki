@@ -5,7 +5,7 @@ Documentación técnica y funcional del proyecto final del curso Fullstack Devel
 ## Contenido
 
 - [[Introducción]]
-- Problemática y objetivos
+- [[Problemática y objetivos]]
 - Arquitectura del sistema
 - Base de datos
 - Sistema de Inscripciones
