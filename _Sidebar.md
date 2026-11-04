@@ -25,7 +25,7 @@
 
 ### Trabajo colaborativo
 
-- [[Flujo de trabajo Git-GitHub]]
+- [[Flujo de trabajo Git‐GitHub]]
 - [[Pruebas y evolución del proyecto]]
 
 ---
