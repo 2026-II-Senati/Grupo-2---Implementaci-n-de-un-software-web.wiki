@@ -71,7 +71,7 @@ Mecanismos utilizados para proteger credenciales, rutas administrativas, sesione
 
 Modelo de ramas, commits, Pull Requests y flujo colaborativo utilizado por el equipo.
 
-- [[Flujo de trabajo Git-GitHub]]
+- [[Flujo de trabajo Git‐GitHub]]
 
 ### 10. Instalación local
 
