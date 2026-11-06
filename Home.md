@@ -1,3 +1,13 @@
+> **DOCUMENTACIÓN HISTÓRICA — NOVIEMBRE DE 2026**
+>
+> Esta Wiki conserva la documentación del proyecto académico **Plataforma Web para la Gestión de Inscripciones y Publicación de Resultados — Concurso Matemático Tarpuy**, desarrollado por el Grupo 2 de SENATI durante el periodo académico 2026-II.
+>
+> La información corresponde al estado del proyecto al **6 de noviembre de 2026** y se mantiene como referencia histórica del proceso de desarrollo, implementación y pruebas.
+>
+> Para consultar la versión más reciente del código y la documentación técnica, revisar la rama `main` y el archivo `README.md` del repositorio.
+>
+> **Estado de la documentación:** Archivo histórico. Podrá actualizarse si el equipo continúa desarrollando el proyecto.
+
 # Plataforma Tarpuy 2026
 
 Documentación técnica y funcional del proyecto final del curso **Fullstack Developer Software** de la carrera de **Ingeniería de Software con Inteligencia Artificial – SENATI**.
